@@ -974,7 +974,7 @@ export default function App() {
         specialties: cleanSpecialties.length > 0 ? cleanSpecialties : ["기업 교육", "비즈니스 매너", "리더십"],
         career: [
           `소속: ${cleanOrgName}`,
-          "현 KPCIA 프레스티지 기업강사협회 정회원",
+          "현 한국프레스티지기업강사협회 정회원",
           "전 기업체 사내 교육 강사"
         ],
         education: ["대학교 경영학 학사 학위 취득"],
@@ -2291,7 +2291,7 @@ export default function App() {
         // Write content row by row with beautiful colors
         // [Banner Area]
         cell('A1:H1', '📋 [KPCIA] 공식 상세 강의 요청서 (출강 파견 안내서)', { size: 14, bold: true, color: 'FFFFFFFF', fill: 'FF0F172A', align: 'center' });
-        cell('A2:H2', '인사이트9교육연구소 × KPCIA 한국 프레스티지 기업 강사 협회', { size: 10, bold: true, color: 'FFF59E0B', fill: 'FF1E293B', align: 'center' });
+        cell('A2:H2', '인사이트9교육연구소 × KPCIA 한국프레스티지기업강사협회', { size: 10, bold: true, color: 'FFF59E0B', fill: 'FF1E293B', align: 'center' });
         cell('A3:H3', `발행일자: ${todayStr}   |   강의 배정상태: 최종 배정 승인 완료 (Assigned)   |   안내서 고유번호: KPCIA-L-${lecture.id.substring(0, 6).toUpperCase()}`, { size: 9, color: 'FF475569', fill: 'FFF8FAFC', align: 'center' });
         cell('A4:H4', '', { border: 'none' });
 
@@ -2407,7 +2407,7 @@ export default function App() {
         cell('A37:H37', '', { border: 'none' });
 
         cell('A38:H38', '상기 명시된 출강 강의 정보를 모두 정확히 인지하였으며, KPCIA 정회원으로서 최고의 품격을 갖춘 강의 품질을 바탕으로 출강 계약상의 업무를 성실히 수행할 것을 서약합니다.', { size: 9.5, bold: true, color: 'FF374151', fill: 'FFF1F5F9', align: 'center' });
-        cell('A39:H39', '발행처: KPCIA 한국 프레스티지 기업 강사 협회 × 인사이트9교육연구소   [ 직인생략 ]', { size: 10.5, bold: true, color: 'FF111827', align: 'center' });
+        cell('A39:H39', '발행처: KPCIA 한국프레스티지기업강사협회 × 인사이트9교육연구소   [ 직인생략 ]', { size: 10.5, bold: true, color: 'FF111827', align: 'center' });
 
         // Save styled workbook using Blob and buffer
         const buffer = await workbook.xlsx.writeBuffer();
@@ -3525,7 +3525,7 @@ export default function App() {
 
               <div className="text-neutral-400 text-xs md:text-sm leading-relaxed space-y-3 max-w-lg font-medium">
                 <p>
-                  한국 프레스티지 기업 강사 협회는 대한민국 대기업 및 공공기관의 ESG 경영, 임직원 소양, 마인드 웰니스를 선도하는 프리미엄 교육 파트너입니다.
+                  한국프레스티지기업강사협회는 대한민국 대기업 및 공공기관의 ESG 경영, 임직원 소양, 마인드 웰니스를 선도하는 프리미엄 교육 파트너입니다.
                 </p>
                 <p>
                   우리는 정형화된 이론 교육을 넘어, 자연과 감각을 깨우는 3대 시그니처 테라피 프로그램을 통해 조직에 건강한 활력과 지속 가능한 변화를 불어넣습니다.
@@ -9313,7 +9313,7 @@ export default function App() {
 
         <div className="max-w-7xl mx-auto px-6 pt-8 mt-8 border-t border-neutral-900/60 text-center flex flex-col md:flex-row justify-between items-center gap-4 text-[10px]">
           <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
-            <span>© 2026 KPCIA 한국기업강사협회 & 인사이트9교육연구소. All Rights Reserved.</span>
+            <span>© 2026 한국프레스티지기업강사협회 & 인사이트9교육연구소. All Rights Reserved.</span>
             <span className="hidden sm:inline text-neutral-800">|</span>
             <div className="flex items-center gap-2.5 text-neutral-400">
               <span className="text-neutral-500 font-bold">관련기관:</span>
